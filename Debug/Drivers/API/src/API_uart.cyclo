@@ -1,0 +1,5 @@
+../Drivers/API/src/API_uart.c:34:8:uartInit	4
+../Drivers/API/src/API_uart.c:66:6:uartSendString	3
+../Drivers/API/src/API_uart.c:81:17:sizeArray	4
+../Drivers/API/src/API_uart.c:98:8:eventBufferFull	2
+../Drivers/API/src/API_uart.c:111:6:HAL_UART_RxCpltCallback	4
